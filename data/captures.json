@@ -12,10 +12,10 @@
     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/53/U/MU/2026/11/S2A_53UMU_20261124_1_L2A/preview.jpg"
   },
   "42063": {
-    "captured_at": "2026-11-05T15:46:42.029000Z",
-    "resolved_at": "2026-11-29T12:07:33.547602+00:00",
-    "scene_id": "S2B_8CNR_20261105_0_L2A",
-    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/8/C/NR/2026/11/S2B_8CNR_20261105_0_L2A/preview.jpg"
+    "captured_at": "2026-11-28T22:40:50.744000Z",
+    "resolved_at": "2026-11-29T22:10:46.330218+00:00",
+    "scene_id": "S2B_46CEP_20261128_1_L2A",
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/46/C/EP/2026/11/S2B_46CEP_20261128_1_L2A/preview.jpg"
   },
   "49260": {
     "captured_at": "2026-11-24T01:00:48.485163Z",

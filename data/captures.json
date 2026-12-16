@@ -1,9 +1,9 @@
 {
   "39084": {
-    "captured_at": "2026-12-08T20:09:58.219601Z",
-    "resolved_at": "2026-12-14T19:33:08.669010+00:00",
-    "scene_id": "LC08_L2SR_052120_20261208_02_T2",
-    "url": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC08_L2SR_052120_20261208_02_T2/thumbnail"
+    "captured_at": "2026-12-03T16:31:37.365412Z",
+    "resolved_at": "2026-12-16T09:30:53.500233+00:00",
+    "scene_id": "LC08_L2SR_017115_20261203_02_T2",
+    "url": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC08_L2SR_017115_20261203_02_T2/thumbnail"
   },
   "40697": {
     "captured_at": "2026-12-04T01:04:26.366000Z",

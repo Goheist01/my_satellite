@@ -1,15 +1,15 @@
 {
   "39084": {
-    "captured_at": "2026-12-03T16:31:37.365412Z",
-    "resolved_at": "2026-12-16T09:30:53.500233+00:00",
-    "scene_id": "LC08_L2SR_017115_20261203_02_T2",
-    "url": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC08_L2SR_017115_20261203_02_T2/thumbnail"
+    "captured_at": "2026-12-09T02:45:06.286199Z",
+    "resolved_at": "2026-12-16T22:40:10.773814+00:00",
+    "scene_id": "LC08_L2SR_116119_20261209_02_T2",
+    "url": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC08_L2SR_116119_20261209_02_T2/thumbnail"
   },
   "40697": {
-    "captured_at": "2026-12-04T01:04:26.366000Z",
-    "resolved_at": "2026-12-14T01:04:13.245178+00:00",
-    "scene_id": "S2A_53JPM_20261204_1_L2A",
-    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/53/J/PM/2026/12/S2A_53JPM_20261204_1_L2A/preview.jpg"
+    "captured_at": "2026-12-14T10:57:24.057000Z",
+    "resolved_at": "2026-12-16T22:40:12.004430+00:00",
+    "scene_id": "S2A_29PRR_20261214_0_L2A",
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/P/RR/2026/12/S2A_29PRR_20261214_0_L2A/preview.jpg"
   },
   "42063": {
     "captured_at": "2026-12-05T15:27:21.088000Z",
@@ -24,9 +24,9 @@
     "url": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC09_L2SP_183027_20261120_02_T1/thumbnail"
   },
   "60989": {
-    "captured_at": "2026-12-13T03:44:07.297000Z",
-    "resolved_at": "2026-12-15T15:27:35.600278+00:00",
-    "scene_id": "S2C_48PTB_20261213_0_L2A",
-    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/P/TB/2026/12/S2C_48PTB_20261213_0_L2A/preview.jpg"
+    "captured_at": "2026-12-09T22:50:07.563000Z",
+    "resolved_at": "2026-12-16T22:40:13.248767+00:00",
+    "scene_id": "S2C_58FFK_20261209_0_L2A",
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/58/F/FK/2026/12/S2C_58FFK_20261209_0_L2A/preview.jpg"
   }
 }

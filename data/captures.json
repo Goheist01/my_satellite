@@ -24,9 +24,9 @@
     "url": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC09_L2SP_183027_20261120_02_T1/thumbnail"
   },
   "60989": {
-    "captured_at": "2026-12-09T22:50:07.563000Z",
-    "resolved_at": "2026-12-16T22:40:13.248767+00:00",
-    "scene_id": "S2C_58FFK_20261209_0_L2A",
-    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/58/F/FK/2026/12/S2C_58FFK_20261209_0_L2A/preview.jpg"
+    "captured_at": "2026-12-07T10:00:22.723000Z",
+    "resolved_at": "2026-12-17T10:00:14.242922+00:00",
+    "scene_id": "S2C_33SUB_20261207_0_L2A",
+    "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/S/UB/2026/12/S2C_33SUB_20261207_0_L2A/preview.jpg"
   }
 }

@@ -1,15 +1,15 @@
 {
   "captures": {
     "errors": {
-      "42063": "no recent S2B scene found in search window",
+      "40697": "no recent S2A scene found in search window",
       "49260": "no recent LC09 scene found in search window",
       "60989": "no recent S2C scene found in search window"
     },
-    "last_attempt_at": "2026-12-18T00:43:54.024305+00:00",
-    "last_success_at": "2026-12-18T00:43:54.024305+00:00",
+    "last_attempt_at": "2026-12-18T09:48:04.138688+00:00",
+    "last_success_at": "2026-12-18T09:48:04.138688+00:00",
     "successes": 2
   },
-  "last_checked_at": "2026-12-18T00:43:54.024305+00:00",
+  "last_checked_at": "2026-12-18T09:48:04.138688+00:00",
   "tle": {
     "errors": {},
     "last_attempt_at": "2026-12-16T22:40:13.749715+00:00",

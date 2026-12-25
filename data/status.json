@@ -3,15 +3,14 @@
     "errors": {
       "39084": "no recent LC08 scene found in search window",
       "40697": "no recent S2A scene found in search window",
-      "42063": "no recent S2B scene found in search window",
       "49260": "no recent LC09 scene found in search window",
       "60989": "no recent S2C scene found in search window"
     },
-    "last_attempt_at": "2026-12-25T01:25:01.816497+00:00",
-    "last_success_at": "2026-12-24T20:41:38.008386+00:00",
-    "successes": 0
+    "last_attempt_at": "2026-12-25T10:44:38.369445+00:00",
+    "last_success_at": "2026-12-25T10:44:38.369445+00:00",
+    "successes": 1
   },
-  "last_checked_at": "2026-12-25T01:25:01.816497+00:00",
+  "last_checked_at": "2026-12-25T10:44:38.369445+00:00",
   "tle": {
     "errors": {
       "37849": "HTTP Error 404: Not Found"

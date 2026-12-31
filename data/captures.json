@@ -18,10 +18,10 @@
     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/H/LB/2026/12/S2B_29HLB_20261221_0_L2A/preview.jpg"
   },
   "49260": {
-    "captured_at": "2026-12-28T23:48:54.754105Z",
-    "resolved_at": "2026-12-30T23:36:40.575633+00:00",
-    "scene_id": "LC09_L2SR_088111_20261228_02_T2",
-    "url": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC09_L2SR_088111_20261228_02_T2/thumbnail"
+    "captured_at": "2026-12-30T10:29:52.150339Z",
+    "resolved_at": "2026-12-31T11:12:41.703649+00:00",
+    "scene_id": "LC09_L2SR_191122_20261230_02_T2",
+    "url": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC09_L2SR_191122_20261230_02_T2/thumbnail"
   },
   "60989": {
     "captured_at": "2026-12-23T10:25:03.158000Z",
